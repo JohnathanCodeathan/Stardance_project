@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://4pqund3nukl7"]
+
+[ext_resource type="PackedScene" uid="uid://s0avgoj8exc5" path="res://sprite_2d.tscn" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=2070633696]
+
+[node name="John Godot" parent="." unique_id=598336774 instance=ExtResource("1_wtcfe")]
+
+[node name="Timmy" type="Timer" parent="John Godot" unique_id=1765551396]
+autostart = true
+
+[node name="Buttorinator" type="Button" parent="." unique_id=1180035631]
+offset_left = 944.0
+offset_top = 46.0
+offset_right = 1105.0
+offset_bottom = 135.0
+text = "Toggle Movement?"
+
+[connection signal="pressed" from="Buttorinator" to="John Godot" method="_on_buttorinator_pressed"]
