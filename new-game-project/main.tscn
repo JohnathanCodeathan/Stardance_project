@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cqow47bch5ocs"]
+
+[ext_resource type="PackedScene" uid="uid://ccbt0ql24jg0x" path="res://john_train_game.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://2i40l6ds35ry" path="res://map.tscn" id="2_0xm2m"]
+
+[node name="main" type="Node" unique_id=788038974]
+
+[node name="Map" parent="." unique_id=560285026 instance=ExtResource("2_0xm2m")]
+
+[node name="John Train Game" parent="." unique_id=150990739 instance=ExtResource("1_ig7tw")]

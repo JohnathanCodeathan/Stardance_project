@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ccbt0ql24jg0x"]
+
+[ext_resource type="Texture2D" uid="uid://bjjkjmf5cltwk" path="res://Art Stuff/BaseCharacter.png" id="2_r88om"]
+[ext_resource type="Script" uid="uid://cw1dj7k3w62e1" path="res://JohnControls.gd" id="3_r88om"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ra2i3"]
+size = Vector2(34, 136)
+
+[node name="John Train Game" type="Node2D" unique_id=150990739]
+position = Vector2(555, 236)
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=611809495]
+position = Vector2(1, 9)
+script = ExtResource("3_r88om")
+
+[node name="Base Sprite" type="Sprite2D" parent="CharacterBody2D" unique_id=1892200864]
+position = Vector2(-1, -8.999985)
+scale = Vector2(1.1052631, 1.1052631)
+texture = ExtResource("2_r88om")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1074564604]
+shape = SubResource("RectangleShape2D_ra2i3")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=85779361]
