@@ -2,9 +2,17 @@
 
 [ext_resource type="PackedScene" uid="uid://ccbt0ql24jg0x" path="res://john_train_game.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://2i40l6ds35ry" path="res://map.tscn" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://0l2iytb8cgnc" path="res://Art Stuff/Cross.png" id="3_h2yge"]
+[ext_resource type="Script" uid="uid://3k32i3p3vwl5" path="res://crosshair.gd" id="4_1bvp3"]
 
 [node name="main" type="Node" unique_id=788038974]
 
 [node name="Map" parent="." unique_id=560285026 instance=ExtResource("2_0xm2m")]
 
 [node name="John Train Game" parent="." unique_id=150990739 instance=ExtResource("1_ig7tw")]
+
+[node name="Cross" type="Sprite2D" parent="." unique_id=1131055853]
+position = Vector2(520, 303)
+scale = Vector2(0.06218411, 0.06218411)
+texture = ExtResource("3_h2yge")
+script = ExtResource("4_1bvp3")

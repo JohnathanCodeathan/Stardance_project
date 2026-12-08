@@ -1,5 +1,5 @@
 extends CharacterBody2D
-var speed = 300
+var speed = 400
 func movement(delta: float):
 	var direction = Input.get_vector("moveleft", "moveright", "moveup", "movedown")
 	velocity = direction * speed
